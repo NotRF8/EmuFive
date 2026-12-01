@@ -162,6 +162,8 @@ Este projeto não contém software de sistema do PS5 nem jogos. Use apenas jogos
 | Another Crab's Treasure | PS4 Pro | 1.0.15 | Roda, 12–17 FPS; artefatos gráficos ficam na tela |
 | Minecraft Dungeons 2 | PS4 Slim | 1.0.12 | Roda com a internet desligada, 20–30 FPS |
 | SteamWorld Build | PS4 Slim | 1.0.15 | Roda, 6–10 FPS; a primeira inicialização leva cerca de 40 min, as seguintes cerca de 17 min com Manter os shaders compilados |
+| Bendy: Lone Wolf | PS4 | 1.0.17 | Roda, cerca de 21 FPS |
+| Poppy Playtime: Chapter 1 | PS4 | 1.0.17 | Roda, cerca de 10 FPS |
 
 </details>
 

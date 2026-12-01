@@ -162,6 +162,8 @@ Bu proje hiçbir PS5 sistem yazılımı ve hiçbir oyun içermez. Yalnızca sahi
 | Another Crab's Treasure | PS4 Pro | 1.0.15 | Çalışıyor, 12–17 FPS; görüntü bozulmaları ekranda kalıyor |
 | Minecraft Dungeons 2 | PS4 Slim | 1.0.12 | İnternet kapalıyken çalışıyor, 20–30 FPS |
 | SteamWorld Build | PS4 Slim | 1.0.15 | Çalışıyor, 6–10 FPS; ilk açılış yaklaşık 40 dk, sonrakiler Derlenmiş gölgelendiricileri sakla ile yaklaşık 17 dk sürüyor |
+| Bendy: Lone Wolf | PS4 | 1.0.17 | Çalışıyor, yaklaşık 21 FPS |
+| Poppy Playtime: Chapter 1 | PS4 | 1.0.17 | Çalışıyor, yaklaşık 10 FPS |
 
 </details>
 
