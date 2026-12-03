@@ -137,10 +137,14 @@ This project contains no PS5 system software and no games. Use only games you ow
 | Hollow Knight: Silksong | PS4 Pro | 1.0.1 | Playable, 60 FPS |
 | Plants vs. Zombies: Replanted | PS4 Pro | 1.0.4 | Playable, locked 60 FPS |
 | Vampire Survivors | PS4 Slim | 1.0.4 | Playable, stable 60 FPS |
+| God of War Sons of Sparta | PS4 Slim | 1.0.6 | Runs, 20–30 FPS, unstable |
+| Golfing Over It with Alva Majo | PS4 Slim | 1.0.6 | Playable |
 | My Little Puppy | PS4 Slim | 1.0.6 | Runs, 3–15 FPS (20–25 in empty areas) |
 | DREDGE | PS4 Pro | 1.0.8 | Playable |
+| Mundaun | PS4 Pro | 1.0.8 | Runs; colours are wrong (too bright, shifted) and menus stutter |
 | Animal Well | PS4 Pro | 1.0.9 | Playable, 42–44 FPS |
 | Teardown | PS4 Pro | 1.0.9 | Runs, 9–12 FPS in game (about 20 in light scenes) with GPU-shared memory |
+| Teardown | PS4 Slim | 1.0.9 | Runs, about 15 FPS on small maps, 1–4 on large maps |
 | Invincible VS | PS4 Pro | 1.0.9 | Starts, 4–5 FPS; not playable yet |
 | Blue Prince | PS4 Pro | 1.0.10 | Playable, about 25 FPS |
 | Wytchwood | PS4 Pro | 1.0.10 | Playable, stable 30 FPS |
@@ -150,11 +154,19 @@ This project contains no PS5 system software and no games. Use only games you ow
 | Iron Lung | PS4 Pro | 1.0.12 | Playable, 60 FPS |
 | The King is Watching | PS4 Pro | 1.0.12 | Playable, 55–60 FPS |
 | Wizard with a Gun | PS4 Pro | 1.0.12 | Runs, 20–30 FPS with stutters; a portal glow stays on screen |
+| Mouse P.I. for Hire | PS4 Pro | 1.0.12 | Runs, 4–22 FPS with stutters and crackling sound |
+| Anger Foot | PS4 Pro | 1.0.12 | Runs, about 4 FPS |
 | Another Crab's Treasure | PS4 Pro | 1.0.15 | Runs, 12–17 FPS; graphics artifacts stay on screen |
 | Minecraft Dungeons 2 | PS4 Slim | 1.0.12 | Runs with the internet off, 20–30 FPS |
+| Minecraft Dungeons 2 | PS4 (original) | 1.0.15 | Runs, about 2 FPS; the GPU stopped after 9 min |
+| Dispatch | PS4 Pro | 1.0.15 | Runs, about 35 FPS (45 in the menu), no sound; drops to 11 FPS in fights, then runs out of memory |
 | SteamWorld Build | PS4 Slim | 1.0.15 | Runs, 6–10 FPS; the first start takes about 40 min, later ones about 17 min with Keep compiled shaders |
-| Bendy: Lone Wolf | PS4 | 1.0.17 | Runs, about 21 FPS |
-| Poppy Playtime: Chapter 1 | PS4 | 1.0.17 | Runs, about 10 FPS |
+| Bendy: Lone Wolf | PS4 Pro | 1.0.17 | Runs, about 21 FPS; some areas are white |
+| Poppy Playtime: Chapter 1 | PS4 Pro | 1.0.17 | Runs, about 10 FPS |
+| Poppy Playtime: Chapter 4 | PS4 Pro | 1.0.17 | Runs, about 29 FPS (7–55) |
+| Taxi Chaos 2 | PS4 Pro | 1.0.17 | Runs, slow (tested without the speed settings) |
+| Human Fall Flat | PS4 Pro | 1.0.17 | Runs, slow (tested without the speed settings) |
+| TEKKEN 3 | PS4 Pro | 1.0.17 | Runs, slow in one test; didn't start in another |
 
 </details>
 
@@ -165,11 +177,23 @@ This project contains no PS5 system software and no games. Use only games you ow
 |---|---|---|---|
 | DRAGON BALL: Sparking! ZERO | PS4 Pro | 1.0.10 | Shows the EULA and online screens, then the GPU stops |
 | Hello Neighbor | PS4 Pro | 1.0.4 | Stops at start (mesh shaders) |
-| Need for Speed Unbound | PS4 Slim | 1.0.6 | Crashes at start (unsupported depth copy) |
+| Need for Speed Unbound | PS4 Slim | 1.0.17 | Crashes at start (unsupported depth copy); reaches the title screen only with test patches |
 | V Rising | PS4 Pro | 1.0.8 | Crashes at start |
 | Serious Sam 4 | PS4 Slim | 1.0.10 | Closes at start (online services) |
 | Serious Sam: Siberian Mayhem | PS4 Slim | 1.0.9 | Closes at start (online services) |
 | The Long Dark | PS4 Slim | 1.0.10 | Stuck on its intro video, no menu |
+| Wobbly Life | PS4 Pro | 1.0.12 | Menu at 4–60 FPS, then crashes |
+| Astro Bot | PS4 Pro | 1.0.12 | Stuck on the loading screen after picking a save, then runs out of memory |
+| Bionic Bay | PS4 Pro | 1.0.12 | Crashes at start (unsupported screen format) |
+| Mewgenics | PS4 Pro | 1.0.12 | Menu at 20–25 FPS, crashes after Play |
+| Digging a Hole | PS4 Pro | 1.0.12 | Only the UI shows (mesh shaders); crashes at start with GPU-shared memory on |
+| Rat Shaker | PS4 Pro | 1.0.12 | Not enough memory at start |
+| Reanimal | PS4 Pro | 1.0.15 | Menu at 11–15 FPS, runs out of memory when a new game loads |
+| Tokyo Xtreme Racer | PS4 Slim | 1.0.17 | Crashes at start |
+| Ghostrunner 2 | PS4 Slim | 1.0.17 | Menu works; in game the screen is black, or very slow with GPU-shared memory off |
+| METAL GEAR SOLID: Peace Walker - Master Collection | PS4 Slim | 1.0.17 | The launcher works; crashes when the game starts (GPU driver) |
+| The Adventures of Elliot: The Millennium Tales | PS4 Pro | 1.0.17 | The GPU stops after the Square Enix logo |
+| Horizon Call of the Mountain | PS4 Pro | 1.0.17 | Can't run: it needs PS VR2 |
 
 </details>
 
