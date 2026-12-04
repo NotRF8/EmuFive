@@ -193,7 +193,7 @@ This project contains no PS5 system software and no games. Use only games you ow
 | Tokyo Xtreme Racer | PS4 Slim | 1.0.17 | Crashes at start |
 | Ghostrunner 2 | PS4 Slim | 1.0.17 | Menu works; in game the screen is black, or very slow with GPU-shared memory off |
 | METAL GEAR SOLID: Peace Walker - Master Collection | PS4 Slim | 1.0.17 | The launcher works; crashes when the game starts (GPU driver) |
-| The Adventures of Elliot: The Millennium Tales | PS4 Pro | 1.0.17 | The GPU stops after the Square Enix logo |
+| The Adventures of Elliot: The Millennium Tales | PS4 Pro | 1.0.17 | Reaches the start menu with GPU-shared memory off; the PS4 freezes after the first loading screen of a new game |
 | Horizon Call of the Mountain | PS4 Pro | 1.0.17 | Can't run: it needs PS VR2 |
 
 </details>
