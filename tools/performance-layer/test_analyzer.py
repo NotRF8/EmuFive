@@ -1,3 +1,4 @@
+
 import subprocess
 import sys
 import unittest
@@ -11,16 +12,6 @@ SAMPLE = FOLDER / "sample_frame_times.csv"
 class PerformanceAnalyzerTests(unittest.TestCase):
 
     def test_sample_csv_results(self):
-            def test_missing_file(self):
-        missing_file = FOLDER / "this_file_does_not_exist.csv"
-
-        result = subprocess.run(
-            [sys.executable, str(ANALYZER), str(missing_file)],
-            capture_output=True,
-            text=True
-        )
-
-        self.assertIn("Error: File not found:", result.stdout)
         result = subprocess.run(
             [sys.executable, str(ANALYZER), str(SAMPLE)],
             capture_output=True,
@@ -42,6 +33,17 @@ class PerformanceAnalyzerTests(unittest.TestCase):
         for expected in expected_results:
             with self.subTest(result=expected):
                 self.assertIn(expected, output)
+
+    def test_missing_file(self):
+        missing_file = FOLDER / "this_file_does_not_exist.csv"
+
+        result = subprocess.run(
+            [sys.executable, str(ANALYZER), str(missing_file)],
+            capture_output=True,
+            text=True
+        )
+
+        self.assertIn("Error: File not found:", result.stdout)
 
 
 if __name__ == "__main__":
