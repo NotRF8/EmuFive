@@ -163,6 +163,7 @@ This project contains no PS5 system software and no games. Use only games you ow
 | SteamWorld Build | PS4 Slim | 1.0.15 | Runs, 6–10 FPS; the first start takes about 40 min, later ones about 17 min with Keep compiled shaders |
 | Bendy: Lone Wolf | PS4 Pro | 1.0.17 | Runs, about 21 FPS; some areas are white |
 | Poppy Playtime: Chapter 1 | PS4 Pro | 1.0.17 | Playable to the end, 15–20 FPS with the speed settings on |
+| NINJA GAIDEN: Ragebound | PS4 Pro | 1.0.17 | Playable, about 53 FPS (4–60) at 1920x1080 with FSR 1 |
 | Poppy Playtime: Chapter 4 | PS4 Pro | 1.0.17 | Runs, about 29 FPS (7–55) |
 | Taxi Chaos 2 | PS4 Pro | 1.0.17 | Runs, slow (tested without the speed settings) |
 | Human Fall Flat | PS4 Pro | 1.0.17 | Runs, slow (tested without the speed settings) |
