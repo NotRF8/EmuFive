@@ -24,6 +24,6 @@ jobs:
       - name: Run performance analyzer
         run: |
           python tools/performance-layer/analyzer.py tools/performance-layer/sample_frame_times.csv
-                - name: Run automated tests
+      - name: Run automated tests
         run: |
           python -m unittest discover -s tools/performance-layer -p "test_*.py" -v
